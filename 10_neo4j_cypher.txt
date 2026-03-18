@@ -1,0 +1,5 @@
+CREATE (a:Person {name:'Ajay'})
+CREATE (b:Person {name:'Akshay'})
+CREATE (a)-[:KNOWS]->(b)
+
+MATCH (n) RETURN n;
